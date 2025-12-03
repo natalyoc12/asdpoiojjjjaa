@@ -1,0 +1,8 @@
+[01-Feb-2024 11:36:57 America/Bogota] Database transaction aborted automatically in /home/univxplu/public_html/virtual/course/modedit.php
+[07-Mar-2024 22:48:16 America/Bogota] Cannot find session record 417730427309a9c5f7d3be3d69bee5d3 for user 2, creating new session.
+[10-Jun-2024 19:48:48 America/Bogota] Exception ignored in shutdown function tool_log\log\manager::dispose: Error al leer de la base de datos
+[11-Nov-2024 22:16:39 America/Bogota] Cannot find session record 1067489ba1f8840ae29ed0f41b0d16a7 for user 2, creating new session.
+[11-Nov-2024 22:16:39 America/Bogota] Cannot find session record 1067489ba1f8840ae29ed0f41b0d16a7 for user 2, creating new session.
+[11-Nov-2024 22:16:39 America/Bogota] Cannot find session record 1067489ba1f8840ae29ed0f41b0d16a7 for user 2, creating new session.
+[03-Mar-2025 08:40:48 America/Bogota] Exception ignored in shutdown function tool_log\log\manager::dispose: Error al leer de la base de datos
+[15-Oct-2025 10:51:30 America/Bogota] Exception ignored in shutdown function tool_log\log\manager::dispose: Error al leer de la base de datos
